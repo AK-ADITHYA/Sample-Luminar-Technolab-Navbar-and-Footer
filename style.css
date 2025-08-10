@@ -1,0 +1,121 @@
+ body {
+     background-color: #39557E;
+ }
+
+ /* Center the links and increase font size */
+ .navbar-nav .nav-link {
+     font-size: 1rem;
+     font-weight: 600;
+     color: #0b1b3f !important;
+     /* dark blue text */
+     margin: 0 8px;
+     /* spacing between links */
+ }
+
+ /* Active link styling */
+ .navbar-nav .nav-link.active {
+     color: #a000d6 !important;
+     /* purple for active */
+ }
+
+ .navbar-nav .nav-link:hover {
+     color: #a000d6 !important;
+     /* purple for active */
+ }
+
+ /* Gradient buttons */
+ .gradient-btn {
+     background: linear-gradient(90deg, #a000d6, #6a00ff);
+     color: white !important;
+     font-weight: 600;
+     border: none;
+     padding: 8px 16px;
+     border-radius: 10px;
+     transition: 0.3s;
+ }
+
+ .gradient-btn:hover {
+     opacity: 0.85;
+ }
+
+.no-arrow > .dropdown-toggle::after {
+    display: none;
+}
+ .nav-item.dropdown:hover .dropdown-menu {
+     display: block;
+ }
+
+ footer a.footer-link {
+     color: lightskyblue;
+     text-decoration: none;
+ }
+
+ .fhover img {
+     transition: opacity 0.3s ease;
+ }
+
+ .fhover:hover img {
+     opacity: 0.7;
+     /* makes it lighter when hovered */
+ }
+
+ .shover {
+     transition: color 0.3s ease;
+     text-decoration: none;
+     color: white;
+     /* default color */
+ }
+
+ .shover:hover {
+     color: lightskyblue;
+ }
+
+ .rhover {
+     transition: color 0.3s ease;
+     text-decoration: none;
+     color: white;
+     /* default color */
+ }
+
+ .rhover:hover {
+     color: purple;
+ }
+
+ .ulhover {
+     transition: color 0.3s ease;
+     text-decoration: none;
+     color: lightskyblue;
+ }
+
+ .ulhover:hover {
+     color: white
+ }
+
+
+
+
+ .contact-dropdown {
+    background-color: #4b0055; /* Purple background */
+    color: white;
+    border-radius: 10px;
+    padding: 15px;
+    width: 320px;
+}
+
+.contact-dropdown p {
+    margin: 5px 0;
+    font-size: 14px;
+}
+
+.contact-dropdown strong {
+    color: white;
+}
+
+.contact-dropdown a {
+    color: #fff;
+    text-decoration: none;
+}
+
+.contact-dropdown a:hover {
+    text-decoration: underline;
+}
